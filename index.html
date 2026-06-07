@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bank Segment Analysis — NexaBank</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Syne:wght@400;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Chart.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js" defer></script>
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── Navigation ─────────────────────────────────────── -->
+  <nav>
+    <div class="nav-logo">Nexa<span>Bank</span></div>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#segments">Segments</a></li>
+      <li><a href="#analytics">Analytics</a></li>
+      <li><a href="#insights">Insights</a></li>
+    </ul>
+
+    <div class="nav-badge">Q2 2025 Report</div>
+
+    <div class="nav-toggle" aria-label="Toggle navigation" role="button" tabindex="0">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <!-- ── Hero ───────────────────────────────────────────── -->
+  <div class="hero">
+    <div class="hero-bg" aria-hidden="true"></div>
+
+    <div class="hero-tag">Bank Segment Intelligence</div>
+
+    <h1>Know Your Customers.<br /><em>Grow Every Segment.</em></h1>
+
+    <p>
+      Comprehensive behavioral and financial analysis across retail, corporate,
+      SME, and private banking segments — turning data into strategy.
+    </p>
+
+    <div class="hero-cta">
+      <a href="#segments" class="btn-primary">Explore Segments</a>
+      <a href="#analytics" class="btn-ghost">View Analytics</a>
+    </div>
+
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <div class="num">4.2M</div>
+        <div class="lbl">Active Customers</div>
+      </div>
+      <div class="hero-stat">
+        <div class="num">$38.7B</div>
+        <div class="lbl">Assets Under Mgmt</div>
+      </div>
+      <div class="hero-stat">
+        <div class="num">6</div>
+        <div class="lbl">Core Segments</div>
+      </div>
+      <div class="hero-stat">
+        <div class="num">94.3%</div>
+        <div class="lbl">Retention Rate</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Segments ───────────────────────────────────────── -->
+  <section id="segments">
+    <div class="section-label">Segment Overview</div>
+    <h2 class="section-title">Six Pillars of<br />Customer Strategy</h2>
+    <p class="section-sub">
+      Each segment is defined by distinct financial behavior, product needs, and
+      risk profile — enabling targeted relationship management.
+    </p>
+
+    <div class="segments-grid">
+
+      <div class="seg-card">
+        <div class="seg-icon" style="background:var(--gold-dim);">🏦</div>
+        <h3>Retail Mass</h3>
+        <p>Day-to-day banking needs. Focus on digital adoption, fee income, and cross-sell of savings products.</p>
+        <div class="seg-bar-track">
+          <div class="seg-bar-fill" data-w="72" style="background:var(--gold);"></div>
+        </div>
+        <div class="seg-pct">72% of customer base · $2.1B deposits</div>
+      </div>
+
+      <div class="seg-card">
+        <div class="seg-icon" style="background:var(--teal-dim);">💎</div>
+        <h3>Affluent / Premium</h3>
+        <p>High-income earners seeking investment products, premium cards, and personalised advisory.</p>
+        <div class="seg-bar-track">
+          <div class="seg-bar-fill" data-w="58" style="background:var(--teal);"></div>
+        </div>
+        <div class="seg-pct">14% of customer base · $9.4B AUM</div>
+      </div>
+
+      <div class="seg-card">
+        <div class="seg-icon" style="background:rgba(167,139,250,0.12);">👑</div>
+        <h3>Private Banking</h3>
+        <p>Ultra-HNW clients. Bespoke wealth management, estate planning, and exclusive credit facilities.</p>
+        <div class="seg-bar-track">
+          <div class="seg-bar-fill" data-w="12" style="background:var(--purple);"></div>
+        </div>
+        <div class="seg-pct">1.2% of customer base · $18.2B AUM</div>
+      </div>
+
+      <div class="seg-card">
+        <div class="seg-icon" style="background:var(--blue-dim);">🏢</div>
+        <h3>SME Banking</h3>
+        <p>Small-medium enterprises. Working capital, trade finance, and payroll services form the core.</p>
+        <div class="seg-bar-track">
+          <div class="seg-bar-fill" data-w="44" style="background:var(--blue);"></div>
+        </div>
+        <div class="seg-pct">8.3% of customer base · $4.7B loans</div>
+      </div>
+
+      <div class="seg-card">
+        <div class="seg-icon" style="background:var(--coral-dim);">🌐</div>
+        <h3>Corporate</h3>
+        <p>Large corporates and multinationals. Structured finance, cash management, and capital markets.</p>
+        <div class="seg-bar-track">
+          <div class="seg-bar-fill" data-w="30" style="background:var(--coral);"></div>
+        </div>
+        <div class="seg-pct">0.5% of customer base · $6.8B revenue</div>
+      </div>
+
+      <div class="seg-card">
+        <div class="seg-icon" style="background:rgba(45,228,195,0.08);">📱</div>
+        <h3>Digital-First</h3>
+        <p>Tech-savvy millennials and Gen Z. App-only banking, BNPL, micro-investments, and P2P.</p>
+        <div class="seg-bar-track">
+          <div class="seg-bar-fill" data-w="85" style="background:var(--teal);"></div>
+        </div>
+        <div class="seg-pct">4% of customer base · 85% app engagement</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── KPI Strip ───────────────────────────────────────── -->
+  <section style="padding-top:0;">
+    <div class="kpi-strip">
+
+      <div class="kpi-card">
+        <div class="kpi-label">Net Revenue</div>
+        <div class="kpi-val" style="color:var(--gold)">$4.82B</div>
+        <div class="kpi-change up">↑ 11.4% YoY</div>
+      </div>
+
+      <div class="kpi-card">
+        <div class="kpi-label">NPS Score</div>
+        <div class="kpi-val" style="color:var(--teal)">+67</div>
+        <div class="kpi-change up">↑ 5pts vs Q1</div>
+      </div>
+
+      <div class="kpi-card">
+        <div class="kpi-label">Loan Book</div>
+        <div class="kpi-val" style="color:var(--blue)">$21.3B</div>
+        <div class="kpi-change up">↑ 8.2% YoY</div>
+      </div>
+
+      <div class="kpi-card">
+        <div class="kpi-label">NPL Ratio</div>
+        <div class="kpi-val" style="color:var(--coral)">2.1%</div>
+        <div class="kpi-change down">↑ 0.3% vs target</div>
+      </div>
+
+      <div class="kpi-card">
+        <div class="kpi-label">CASA Ratio</div>
+        <div class="kpi-val" style="color:var(--purple)">48.6%</div>
+        <div class="kpi-change up">↑ 2.1pts YoY</div>
+      </div>
+
+      <div class="kpi-card">
+        <div class="kpi-label">Cost-to-Income</div>
+        <div class="kpi-val">41.7%</div>
+        <div class="kpi-change up">↓ 3.2pts YoY</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── Analytics ──────────────────────────────────────── -->
+  <section id="analytics">
+    <div class="section-label">Analytics</div>
+    <h2 class="section-title">Revenue & Deposit<br />Performance</h2>
+    <p class="section-sub">
+      Quarterly revenue contribution by segment and deposit composition trends
+      over the past 6 quarters.
+    </p>
+
+    <div class="charts-layout">
+
+      <!-- Revenue horizontal bar -->
+      <div class="chart-card">
+        <h4>Revenue by Segment — Q2 2025</h4>
+        <div class="ch-sub">Net revenue in USD billions</div>
+        <div class="chart-legend">
+          <span><span class="legend-dot" style="background:#c9a84c"></span>Retail Mass</span>
+          <span><span class="legend-dot" style="background:#2de4c3"></span>Affluent</span>
+          <span><span class="legend-dot" style="background:#a78bfa"></span>Private</span>
+          <span><span class="legend-dot" style="background:#5b8ff9"></span>SME</span>
+          <span><span class="legend-dot" style="background:#ff6b6b"></span>Corporate</span>
+          <span><span class="legend-dot" style="background:#4fd1c5"></span>Digital</span>
+        </div>
+        <div style="position:relative; height:260px;">
+          <canvas id="revenueChart"
+                  role="img"
+                  aria-label="Horizontal bar chart showing net revenue by banking segment in Q2 2025">
+            Revenue: Retail $1.35B, Affluent $1.16B, Private $1.06B, SME $0.58B, Corporate $0.53B, Digital $0.14B
+          </canvas>
+        </div>
+      </div>
+
+      <!-- AUM doughnut -->
+      <div class="chart-card">
+        <h4>AUM Distribution</h4>
+        <div class="ch-sub">Share of assets under management</div>
+        <div class="chart-legend">
+          <span><span class="legend-dot" style="background:#a78bfa"></span>Private 47%</span>
+          <span><span class="legend-dot" style="background:#2de4c3"></span>Affluent 24%</span>
+          <span><span class="legend-dot" style="background:#ff6b6b"></span>Corp. 18%</span>
+          <span><span class="legend-dot" style="background:#5b8ff9"></span>SME 11%</span>
+        </div>
+        <div style="position:relative; height:220px;">
+          <canvas id="aumChart"
+                  role="img"
+                  aria-label="Doughnut chart showing AUM split: Private 47%, Affluent 24%, Corporate 18%, SME 11%">
+            AUM: Private 47%, Affluent 24%, Corporate 18%, SME 11%
+          </canvas>
+        </div>
+      </div>
+
+      <!-- Deposit trend line — full width -->
+      <div class="chart-card" style="grid-column: 1 / -1;">
+        <h4>Quarterly Deposit Trend — All Segments</h4>
+        <div class="ch-sub">Total deposits in USD billions across 6 quarters</div>
+        <div class="chart-legend">
+          <span><span class="legend-dot" style="background:#c9a84c"></span>Retail</span>
+          <span><span class="legend-dot" style="background:#2de4c3"></span>Affluent</span>
+          <span><span class="legend-dot" style="background:#5b8ff9"></span>SME</span>
+        </div>
+        <div style="position:relative; height:240px;">
+          <canvas id="trendChart"
+                  role="img"
+                  aria-label="Line chart showing quarterly deposit trends from Q1 2024 to Q2 2025 for Retail, Affluent, and SME segments">
+            Deposit trend Q1 2024–Q2 2025: Retail grew from $1.75B to $2.10B, Affluent from $0.74B to $0.98B, SME from $0.38B to $0.58B
+          </canvas>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── Insights ────────────────────────────────────────── -->
+  <section id="insights">
+    <div class="section-label">Strategic Insights</div>
+    <h2 class="section-title">Segment Risk &<br />Opportunity Matrix</h2>
+    <p class="section-sub">
+      Key metrics and strategic priorities per segment based on Q2 2025 analysis.
+    </p>
+
+    <div style="overflow-x:auto; margin-top:2rem; background:var(--bg2); border:0.5px solid var(--border); border-radius:var(--radius);">
+      <table class="insights-table">
+        <thead>
+          <tr>
+            <th>Segment</th>
+            <th>Revenue Share</th>
+            <th>Growth YoY</th>
+            <th>Avg. Products / Customer</th>
+            <th>Risk Profile</th>
+            <th>Priority Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong style="color:var(--gold)">Retail Mass</strong></td>
+            <td>28%</td>
+            <td>+6.2%</td>
+            <td>2.4</td>
+            <td><span class="segment-pill risk-low">Low</span></td>
+            <td>Digital migration &amp; cross-sell</td>
+          </tr>
+          <tr>
+            <td><strong style="color:var(--teal)">Affluent</strong></td>
+            <td>24%</td>
+            <td>+13.1%</td>
+            <td>4.7</td>
+            <td><span class="segment-pill risk-low">Low</span></td>
+            <td>Investment product expansion</td>
+          </tr>
+          <tr>
+            <td><strong style="color:var(--purple)">Private Banking</strong></td>
+            <td>22%</td>
+            <td>+9.4%</td>
+            <td>7.2</td>
+            <td><span class="segment-pill risk-med">Medium</span></td>
+            <td>Relationship manager hiring</td>
+          </tr>
+          <tr>
+            <td><strong style="color:var(--blue)">SME</strong></td>
+            <td>12%</td>
+            <td>+14.7%</td>
+            <td>3.9</td>
+            <td><span class="segment-pill risk-med">Medium</span></td>
+            <td>Trade finance &amp; cash management</td>
+          </tr>
+          <tr>
+            <td><strong style="color:var(--coral)">Corporate</strong></td>
+            <td>11%</td>
+            <td>+4.1%</td>
+            <td>8.6</td>
+            <td><span class="segment-pill risk-high">High</span></td>
+            <td>Structured credit risk review</td>
+          </tr>
+          <tr>
+            <td><strong style="color:var(--teal)">Digital-First</strong></td>
+            <td>3%</td>
+            <td>+38.2%</td>
+            <td>1.8</td>
+            <td><span class="segment-pill risk-low">Low</span></td>
+            <td>BNPL &amp; micro-investment launch</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ── Footer ─────────────────────────────────────────── -->
+  <footer>
+    <div class="f-logo">Nexa<span>Bank</span> Analytics</div>
+    <p>Q2 2025 Segment Intelligence Report · Confidential · Internal Use Only</p>
+    <p>© 2025 NexaBank. All rights reserved.</p>
+  </footer>
+
+  <!-- Main Script -->
+  <script src="main.js"></script>
+
+</body>
+</html>
